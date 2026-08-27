@@ -1,6 +1,7 @@
-Welcome to the ML-estudos wiki!
+# Machine Learning Aplicado
 
-Aqui você terá acesso a materiais complementares de estudo sobre **Machine Learning Aplicado**.<br>
+Welcome to the ML-estudos wiki!
+Aqui você terá acesso aos materiais complementares para estudo.<br>
 
 ## Aulas<br>
 1. [Aula 1 - 25/08](https://drive.google.com/file/d/1Wq0BzFT08mUb-RHBsss66b-R45u4CfIG/view?usp=drive_link)<br>
