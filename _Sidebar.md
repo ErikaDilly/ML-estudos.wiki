@@ -1,3 +1,5 @@
+🔎 _Dica: Use a barra de pesquisa no topo direito para encontrar termos como "Regressão" ou "Scikit"._
+
 ### 🏠 [[Home]]
 
 ### 📅 Aulas
