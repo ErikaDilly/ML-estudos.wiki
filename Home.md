@@ -1,6 +1,6 @@
 # Machine Learning Aplicado
 
-Bem-vindo a wiki de estudos de Machile Learning Aplicado!
+Bem-vindo a wiki de estudos de **Machile Learning Aplicado**!<br>
 Aqui você terá acesso aos materiais complementares para estudo.<br>
 
 ## Aulas<br>
