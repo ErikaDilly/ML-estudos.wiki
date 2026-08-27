@@ -2,6 +2,13 @@ Welcome to the ML-estudos wiki!
 
 Aqui você terá acesso a materiais complementares de estudo sobre **Machine Learning Aplicado**.<br>
 
+Aulas<br>
+[27/08 - Aula 1](Drive publico)<br>
+28/08 - Aula 2<br>
+<br><br><br>
+
+
+
 [Lib::scikit](https://scikit-learn.org/stable/user_guide.html?utm_source=chatgpt.com)<br>
 [Google Developers::Curso intensivo de machine learning](https://developers.google.com/machine-learning/crash-course?hl=pt-BR&utm_source=chatgpt.com)<br>
 [IBM::O que é aprendizado de máquina?](https://www.ibm.com/br-pt/think/topics/machine-learning?utm_source=chatgpt.com)<br>
