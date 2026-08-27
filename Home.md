@@ -8,7 +8,6 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 2. Aula 2 - 26/08 <br>
 3. Aula 3 - 27/08 <br>
 4. Aula 4 - 28/08 <br>
-<br><br><br>
 
 ## Primeiros Passos<br>
 [Primeiros passos com o Google Colab](https://www.youtube.com/watch?v=b8O37dWq2f8)<br>
