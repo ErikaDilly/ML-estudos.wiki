@@ -18,7 +18,7 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 
 
 ## Vídeos:<br>
-[Curso Online Machine Learning USP - 1de8 aulas](https://www.youtube.com/watch?v=AQT1yLwHlnA&list=PLFE-LjWAAP9QEC8KhIBWxM_tquU8UmuYW)<br>
+[Curso Online Machine Learning USP - Aula 1 de 8 ](https://www.youtube.com/watch?v=AQT1yLwHlnA&list=PLFE-LjWAAP9QEC8KhIBWxM_tquU8UmuYW)<br>
 [Machine Learning Explicado](https://www.youtube.com/watch?v=0PrOA2JK6GQ)<br><br>
 
 
