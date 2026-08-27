@@ -10,6 +10,8 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 4. Aula 4 - 28/08 <br>
 <br><br><br>
 
+## Primeiros Passos<br>
+[Primeiros passos com o Google Colab](https://www.youtube.com/watch?v=b8O37dWq2f8)<br>
 
 ## Cursos de Referência<br>
 [Lib::scikit](https://scikit-learn.org/stable/user_guide.html?utm_source=chatgpt.com)<br>
@@ -22,4 +24,3 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 [Machine Learning Explicado](https://www.youtube.com/watch?v=0PrOA2JK6GQ)<br><br>
 
 
-[Primeiros passos com o Google Colab](https://www.youtube.com/watch?v=b8O37dWq2f8)<br>
