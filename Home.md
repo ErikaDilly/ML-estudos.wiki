@@ -2,7 +2,7 @@ Welcome to the ML-estudos wiki!
 
 Aqui você terá acesso a materiais complementares de estudo sobre **Machine Learning Aplicado**.<br>
 
-Aulas<br>
+**Aulas**<br>
 [27/08 - Aula 1](Drive publico)<br>
 28/08 - Aula 2<br>
 <br><br><br>
