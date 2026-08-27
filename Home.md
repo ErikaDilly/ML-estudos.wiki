@@ -3,7 +3,7 @@ Welcome to the ML-estudos wiki!
 Aqui você terá acesso a materiais complementares de estudo sobre **Machine Learning Aplicado**.<br>
 
 **Aulas**<br>
-[27/08 - Aula 1](Drive publico)<br>
+[27/08 - Aula 1](https://drive.google.com/file/d/1Wq0BzFT08mUb-RHBsss66b-R45u4CfIG/view?usp=drive_link)<br>
 28/08 - Aula 2<br>
 <br><br><br>
 
