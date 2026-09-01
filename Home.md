@@ -3,27 +3,25 @@
 Bem-vindo a wiki de estudos de **Machile Learning Aplicado**!<br>
 Aqui você terá acesso aos materiais complementares para estudo.<br>
 
+## Avaliações<br>
 ### [TRABALHO AVALIATIVO 1](https://drive.google.com/file/d/1bhidEZEtRrXF1324KhYfXRltInK9IA6s/view?usp=drive_link) <br>
 
 ## Aulas<br>
 1. [Aula 1 - 25/08](https://drive.google.com/file/d/1Wq0BzFT08mUb-RHBsss66b-R45u4CfIG/view?usp=drive_link)<br>
 2. Aula 2 - 26/08 <br>
-3. [Aula 3 - 27/08](https://github.com/ErikaDilly/ML-estudos/wiki/Preparacao%E2%80%90Google%E2%80%90Colab.md) <br>
-[Passo a passo visual aqui](https://drive.google.com/file/d/1DF1h7KAY7ZrmYRrS46Xp9U8N13jFJmG8/view?usp=drive_link)
+3. [Aula 3 - 27/08](https://github.com/ErikaDilly/ML-estudos/wiki/Preparacao%E2%80%90Google%E2%80%90Colab.md)  -> [Passo a passo visual aqui](https://drive.google.com/file/d/1DF1h7KAY7ZrmYRrS46Xp9U8N13jFJmG8/view?usp=drive_link)
 4. [Aula 4 - 28/08](https://drive.google.com/file/d/1cYaTeUr_wHzSLJ9A4Y-TFtXQi7whvJXo/view?usp=sharing) <br>
-----> https://github.com/ErikaDilly/ML-estudos/wiki/Preparacao%E2%80%90Google%E2%80%90Colab.md <br><br><br>
- <br> <br>
+       [Preparação Google Colab](https://github.com/ErikaDilly/ML-estudos/wiki/Preparacao%E2%80%90Google%E2%80%90Colab.md) <br>
 5. [Aula 5 - 31/08](https://drive.google.com/file/d/1jRg5h-Ba7ISOR6HI6ZkaPJbjVW9SXVqz/view?usp=drive_link) <br>
-----> https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html <br>
-----> https://inria.github.io/scikit-learn-mooc/python_scripts/datasets_california_housing.html <br>
-
- <br>
+       [Carregando DataSet público california_housing](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html)<br>
+       [Exemplo externo usando california_housing](https://inria.github.io/scikit-learn-mooc/python_scripts/datasets_california_housing.html) <br>
+       [Exemplo Colab DataSet Publico california_housing](https://colab.research.google.com/drive/1pi1ygM7W-9eMoXcNE1V03LQOS02LHeWd?usp=sharing)<br>
 6. [Aula 6 - 01/09]() <br>
 7. [Aula 7 - 02/09]() <br>
 8. [Aula 8 - 03/09]() <br>
 9. [Aula 9 - 04/09]() <br>
 
---> https://colab.research.google.com/drive/1pi1ygM7W-9eMoXcNE1V03LQOS02LHeWd?usp=sharing
+
 
 
 ## Primeiros Passos<br>
