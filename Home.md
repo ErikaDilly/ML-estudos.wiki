@@ -10,6 +10,8 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 [Passo a passo visual aqui](https://drive.google.com/file/d/1DF1h7KAY7ZrmYRrS46Xp9U8N13jFJmG8/view?usp=drive_link)
 4. [Aula 4 - 28/08](https://github.com/ErikaDilly/ML-estudos/wiki/Preparacao%E2%80%90Google%E2%80%90Colab.md) <br>
 5. [Aula 5 - 31/08](https://drive.google.com/file/d/1jRg5h-Ba7ISOR6HI6ZkaPJbjVW9SXVqz/view?usp=drive_link) <br>
+----> https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html <br>
+----> https://inria.github.io/scikit-learn-mooc/python_scripts/datasets_california_housing.html
 
 # [TRABALHO AVALIATIVO 1](https://drive.google.com/file/d/1bhidEZEtRrXF1324KhYfXRltInK9IA6s/view?usp=drive_link) <br>
 
