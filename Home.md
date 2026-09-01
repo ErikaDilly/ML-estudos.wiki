@@ -8,7 +8,10 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 2. Aula 2 - 26/08 <br>
 3. [Aula 3 - 27/08](https://github.com/ErikaDilly/ML-estudos/wiki/Preparacao%E2%80%90Google%E2%80%90Colab.md) <br>
 [Passo a passo visual aqui](https://drive.google.com/file/d/1DF1h7KAY7ZrmYRrS46Xp9U8N13jFJmG8/view?usp=drive_link)
-4. Aula 4 - 28/08 <br>
+4. [Aula 4 - 28/08](https://github.com/ErikaDilly/ML-estudos/wiki/Preparacao%E2%80%90Google%E2%80%90Colab.md) <br>
+5. [Aula 5 - 31/08](https://drive.google.com/file/d/1jRg5h-Ba7ISOR6HI6ZkaPJbjVW9SXVqz/view?usp=drive_link) <br>
+
+# [TRABALHO AVALIATIVO 1](https://drive.google.com/file/d/1bhidEZEtRrXF1324KhYfXRltInK9IA6s/view?usp=drive_link) <br>
 
 ## Primeiros Passos<br>
 [Primeiros passos com o Google Colab](https://www.youtube.com/watch?v=b8O37dWq2f8)<br>
