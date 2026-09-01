@@ -8,6 +8,12 @@
 * [[Aula 3 - 27/08]]
 * [[Aula 4 - 28/08]]
 
+* [[Aula 5 - 31/08]]
+* [[Aula 6 - 01/09]]
+* [[Aula 7 - 02/09]]
+* [[Aula 8 - 03/09]]
+* [[Aula 9 - 04/09]]
+
 ### 🚀 Primeiros Passos
 * [[Primeiros passos com o Google Colab]]
 
