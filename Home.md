@@ -16,7 +16,7 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
        [Carregando DataSet público california_housing](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html)<br>
        [Exemplo externo usando california_housing](https://inria.github.io/scikit-learn-mooc/python_scripts/datasets_california_housing.html) <br>
        [Exemplo Colab DataSet Publico california_housing](https://colab.research.google.com/drive/1pi1ygM7W-9eMoXcNE1V03LQOS02LHeWd?usp=sharing)<br>
-6. Aula 6 - 01/09 <br>
+6. [Aula 6 - 01/09](https://drive.google.com/file/d/1YIOUfTrWuSPPF05C38GQyiXynkJxQICB/view?usp=sharing) <br>
 7. Aula 7 - 02/09 <br>
 8. Aula 8 - 03/09 <br>
 9. Aula 9 - 04/09 <br>
