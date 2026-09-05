@@ -19,7 +19,7 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 6. [Aula 6 - 01/09](https://drive.google.com/file/d/1YIOUfTrWuSPPF05C38GQyiXynkJxQICB/view?usp=sharing) <br>
 7. Aula 7 - 02/09 <br>
 8. [Aula 8 - 03/09](https://drive.google.com/file/d/120LXI_6zhMdDEBJWUjmor6r8WyG6y-M8/view?usp=sharing) <br>
-9. Aula 9 - 04/09 <br>
+9. [Aula 9 - 04/09](https://drive.google.com/file/d/1lpVQ4Ph-zvjDO9LfuLN2qH-1PPghRrJK/view?usp=sharing) <br>
 
 
 
