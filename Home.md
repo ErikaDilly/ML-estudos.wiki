@@ -20,6 +20,9 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
 7. Aula 7 - 02/09 <br>
 8. [Aula 8 - 03/09](https://drive.google.com/file/d/120LXI_6zhMdDEBJWUjmor6r8WyG6y-M8/view?usp=sharing) <br>
 9. [Aula 9 - 04/09](https://drive.google.com/file/d/1lpVQ4Ph-zvjDO9LfuLN2qH-1PPghRrJK/view?usp=sharing) <br>
+    > [Colab aula](https://colab.research.google.com/drive/1kjUJXC8Fkqg_NZq4ApLqKpuP2V4AtzRl?usp=sharing)
+    > [Filmes de IA e Machine Learning](https://drive.google.com/file/d/1k7Z5UeLRnc8ja5ZI9VjoxGUzGRsH05M-/view?usp=sharing)
+    > [Machine Learning no Dia-a-dia](https://drive.google.com/file/d/1X3Mcf6hRC0q5jT91oQTFJXtnRsYllTix/view?usp=sharing)
 
 
 
