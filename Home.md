@@ -23,7 +23,7 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
     > [Colab aula Random Forest + SVM + K-Mean](https://colab.research.google.com/drive/1kjUJXC8Fkqg_NZq4ApLqKpuP2V4AtzRl?usp=sharing) <br>
     > [Filmes de IA e Machine Learning](https://drive.google.com/file/d/1k7Z5UeLRnc8ja5ZI9VjoxGUzGRsH05M-/view?usp=sharing) <br>
     > [Machine Learning no Dia-a-dia](https://drive.google.com/file/d/1X3Mcf6hRC0q5jT91oQTFJXtnRsYllTix/view?usp=sharing)
-
+10.[Aula 10 - 11/09](https://drive.google.com/file/d/1AfqJekQNA3LdFeWGBoIOh16biDdZ2d0u/view?usp=sharing)
 
 
 
