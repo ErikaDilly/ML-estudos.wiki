@@ -24,8 +24,8 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
     > [Filmes de IA e Machine Learning](https://drive.google.com/file/d/1k7Z5UeLRnc8ja5ZI9VjoxGUzGRsH05M-/view?usp=sharing) <br>
     > [Machine Learning no Dia-a-dia](https://drive.google.com/file/d/1X3Mcf6hRC0q5jT91oQTFJXtnRsYllTix/view?usp=sharing)<br>
 
-10.[Aula 10 - 11/09](https://drive.google.com/file/d/1AfqJekQNA3LdFeWGBoIOh16biDdZ2d0u/view?usp=sharing)
-
+10. [Aula 10 - 11/09](https://drive.google.com/file/d/1AfqJekQNA3LdFeWGBoIOh16biDdZ2d0u/view?usp=sharing)<br>
+11. [Aula 11 - 14/09](https://drive.google.com/file/d/1WkZApNzkpDchw-YSarumokuEchHPtZPe/view?usp=sharing)
 
 
 ## Primeiros Passos<br>
