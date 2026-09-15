@@ -25,8 +25,8 @@ Aqui você terá acesso aos materiais complementares para estudo.<br>
     > [Machine Learning no Dia-a-dia](https://drive.google.com/file/d/1X3Mcf6hRC0q5jT91oQTFJXtnRsYllTix/view?usp=sharing)<br>
 
 10. [Aula 10 - 11/09](https://drive.google.com/file/d/1AfqJekQNA3LdFeWGBoIOh16biDdZ2d0u/view?usp=sharing)<br>
-11. [Aula 11 - 14/09](https://drive.google.com/file/d/1WkZApNzkpDchw-YSarumokuEchHPtZPe/view?usp=sharing)
-
+11. [Aula 11 - 14/09](https://drive.google.com/file/d/1WkZApNzkpDchw-YSarumokuEchHPtZPe/view?usp=sharing)<br>
+12. [Aula 12 - 15/09](https://drive.google.com/file/d/1WkZApNzkpDchw-YSarumokuEchHPtZPe/view?usp=sharing)
 
 ## Primeiros Passos<br>
 [Primeiros passos com o Google Colab](https://www.youtube.com/watch?v=b8O37dWq2f8)<br>
